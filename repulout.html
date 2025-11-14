@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Repülőjegy Foglalás</title>
+</head>
+<body>
+
+<header class="header">
+    <img src="logo.png" class="logo" alt="Logo">
+    <h1>SB Flight</h1>
+</header>
+
+<p>Kérjük, töltse ki az alábbi adatokat:</p>
+
+<div class="container">
+    <form>
+
+        <h3>Személyes adatok</h3>
+
+        <label>Vezetéknév</label>
+        <input type="text" name="vezeteknev" placeholder="Pl. Lakatos" required>
+
+        <label>Keresztnév</label>
+        <input type="text" name="keresztnev" placeholder="Pl. Damajanti" required>
+
+        <label>E-mail cím</label>
+        <input type="email" name="email" placeholder="Pl. valami@gmail.com" required>
+
+        <label>Telefonszám</label>
+        <input type="tel" name="telefon" placeholder="+36 30 123 4567" required>
+
+        <label>Okmány típusa</label>
+        <select name="okmany_tipus">
+            <option value="szemelyi">Személyi igazolvány</option>
+            <option value="utlevel">Útlevél</option>
+            <option value="jogositvany">Jogosítvány</option>
+        </select>
+
+        <label>Okmány azonosító</label>
+        <input type="text" name="okmany_azon" placeholder="Pl. 123456AB" required>
+
+
+        <h3>Utazási adatok</h3>
+
+        <label>Indulási város</label>
+        <input type="text" name="honnan" placeholder="Pl. Budapest" required>
+
+        <label>Érkezési város</label>
+        <input type="text" name="hova" placeholder="Pl. London" required>
+
+        <label>Indulás dátuma</label>
+        <input type="date" name="indulas" required>
+
+        <label>Visszaút dátuma (opcionális)</label>
+        <input type="date" name="visszaut">
+
+        <label>Utasok száma</label>
+        <select name="utasok">
+            <option value="1">1 utas</option>
+            <option value="2">2 utas</option>
+            <option value="3">3 utas</option>
+            <option value="4">4 utas</option>
+        </select>
+
+        <label>Osztály</label>
+        <select name="osztaly">
+            <option value="economy">Economy</option>
+            <option value="business">Business</option>
+            <option value="first">First Class</option>
+        </select>
+        
+        <label>Űlőhely</label>
+        <select name="ulohely">
+            <option value="1-5">1-5. sor</option>
+            <option value="6-10">6-10. sor</option>
+            <option value="11-15">11-15. sor</option>
+            <option value="16-20">16-20. sor</option>
+            <option value="21-25">21-25. sor</option>
+        </select>
+
+        <h3>Szolgáltatások</h3>
+        <label class="checkbox-label"><input type="checkbox" name="szolgaltatas_etel"> Fedélzeti étel</label>
+        <label class="checkbox-label"><input type="checkbox" name="szolgaltatas_elso"> Elsőbbségi beszállás</label>
+        <label class="checkbox-label"><input type="checkbox" name="szolgaltatas_ablak"> Ablak melletti ülés</label>
+        <label class="checkbox-label"><input type="checkbox" name="szolgaltatas_extra_labter"> Extra lábtér</label>
+        <label class="checkbox-label"><input type="checkbox" name="szolgaltatas_wifi"> Fedélzeti Wi-Fi</label>
+
+        <h3>Fizetési mód</h3>
+        <label class="radio-label"><input type="radio" name="fizetes" value="bankkartya" required> Bankkártya</label>
+        <label class="radio-label"><input type="radio" name="fizetes" value="keszpenz"> Készpénz</label>
+        <label class="radio-label"><input type="radio" name="fizetes" value="utalas"> Banki utalás</label>
+
+        <button type="submit">Foglalás</button>
+
+    </form>
+</div>
+
+<footer class="footer">
+    <p>© 2025 Repülőjegy Foglaló Rendszer – Minden jog fenntartva.</p>
+</footer>
+
+</body>
+</html>
